@@ -9,12 +9,22 @@ wheels/
 # Virtual environments
 .venv
 
+# Secrets -- holds the Supabase service_role key
+.env
+.env.local
+
 cbis_ddsm/
 cbis_ddsm_png/
 cbis-ddsm-cache/
 cbis-ddsm-cache-indexed/
+cbis-ddsm-cache-hires/
+
+notebooks/explainability/figures/
 
 # Model weights / checkpoints (too large for git)
 *.pt
 *.pth
 
+
+# Local SQLite mode (npm run dev:local)
+local-data/
